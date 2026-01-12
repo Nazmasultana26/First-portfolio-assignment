@@ -1,0 +1,104 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(125, 134, 43);
+}
+/*shared style */
+.font-inter {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+
+.logo h2 {
+    font-size: 100px;
+} 
+color: rgb(42, 28, 117);
+
+  /*Main style*/  
+}
+header {
+    background-color: rgb(161, 154, 145);
+    
+}
+nav{
+    align-items: center;
+    display:flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+}
+
+
+/* home-section */
+.home-section {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.home-section h1 {
+    font: 42px;
+    margin: bottom 20px;
+}
+.home-section span {
+    color: rgb(222, 218, 226);
+}    
+.home-section p {
+    color: rgb(66, 3, 71);
+    margin: bottom 30px;
+    font-size: 18px;
+}
+.buttons button {
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+.btn-primary {
+    background-color: rgba(0, 0, 0, 0.041);
+}
+/* Challenge section */
+.challenge {
+    background-color: aquamarine;
+    text-align: center;
+    padding: 60px 20px;
+}
+.challenge h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+.challenge-list {
+    display: flex;
+    text-align: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.challenge-item {
+    background-color: brown;
+    padding: 25px 30px;
+    border-radius: 8px;
+    width: 200px;
+}
+
+/* about section*/
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 15px
+
+}
+.about-text p {
+    color: coral;
+}
+.about-image img {
+    width: 300px;
+}
